@@ -60,6 +60,7 @@ app.add_middleware(
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "https://waffle-backend-rxcm.onrender.com",
+        "https://waffle-12nuvseqh-mulugeta-meharis-projects.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],

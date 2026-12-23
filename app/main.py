@@ -57,8 +57,6 @@ app = FastAPI(title=settings.APP_NAME, lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
         "https://waffle-backend-rxcm.onrender.com",
         "https://framing-hierarchy-such-prohibited.trycloudflare.com",
         "https://waffle-12nuvseqh-mulugeta-meharis-projects.vercel.app",

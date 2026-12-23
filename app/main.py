@@ -62,7 +62,7 @@ app.add_middleware(
         "https://waffle-12nuvseqh-mulugeta-meharis-projects.vercel.app",
         "https://waffle-backend-rxcm.onrender.com",
     ],
-    allow_credentials=False,
+    allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )

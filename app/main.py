@@ -58,6 +58,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://waffle-frontend-livid.vercel.app",
+        "https://196.190.212.135:54464",
         "https://framing-hierarchy-such-prohibited.trycloudflare.com",
         "https://waffle-12nuvseqh-mulugeta-meharis-projects.vercel.app",
         "https://waffle-backend-rxcm.onrender.com",

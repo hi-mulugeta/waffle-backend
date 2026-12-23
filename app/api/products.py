@@ -114,7 +114,7 @@ async def search_products(
 
     # base filter
     q_base = select(Product).where(
-        text("search_vector @@ plainto_tsquery('english', :q)").bindparams(q=q)
+        (Product.title.ilike(f"%{q}%")) | (Product.description.ilike(f"%{q}%"))
     )
     if status != "all":
         q_base = q_base.where(Product.status == ProductStatus(status))
@@ -338,7 +338,6 @@ async def create_product(
     )
 
 
-
 @router.patch(
     "/{product_id}",
     response_model=ProductDetail,
@@ -410,7 +409,6 @@ async def update_product(
     )
 
 
-
 @router.post(
     "/{product_id}/activate",
     response_model=ProductDetail,
@@ -458,7 +456,6 @@ async def activate_product(
         my_entries=[],
         draw=None,
     )
-
 
 
 @router.post(

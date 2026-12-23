@@ -14,7 +14,9 @@ class Settings(BaseSettings):
     CHAPA_CALLBACK_URL: str = (
         "https://visitor-scores-groove-hundred.trycloudflare.com/payments/chapa/callback"
     )
-    CHAPA_RETURN_URL: str = "http://localhost:5173/payments/chapa/return"
+    CHAPA_RETURN_URL: str = (
+        " https://framing-hierarchy-such-prohibited.trycloudflare.com/payments/chapa/return"
+    )
     SMS_PROVIDER: str = "afromessage"  # mock | afromessage | geezsms
     SMS_API_KEY: str = (
         "eyJhbGciOiJIUzI1NiJ9.eyJpZGVudGlmaWVyIjoiU2xTYzdtY2VOQU1pV1RZYnlSd0ZtOFZxRDZLT0Fwa2giLCJleHAiOjE5NTU3MDk3NzcsImlhdCI6MTc5Nzk0MzM3NywianRpIjoiODlkMDhkZmUtNDI3NS00MzUyLTkxYTItMGNiNDBkYmFlODUwIn0.g-IvPAYlWkrX9BZjDYHLzBwE23x3maB7LJwSt2Cb6P4"

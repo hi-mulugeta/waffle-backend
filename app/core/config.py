@@ -12,10 +12,10 @@ class Settings(BaseSettings):
     CHAPA_WEBHOOK_SECRET: str = "let there be light"
     CHAPA_BASE_URL: str = "https://api.chapa.co/v1"
     CHAPA_CALLBACK_URL: str = (
-        "https://visitor-scores-groove-hundred.trycloudflare.com/payments/chapa/callback"
+        "https://waffle-api-ten.vercel.app/payments/chapa/callback"
     )
     CHAPA_RETURN_URL: str = (
-        " https://framing-hierarchy-such-prohibited.trycloudflare.com/payments/chapa/return"
+        "https://waffle-frontend-livid.vercel.app/payments/chapa/return"
     )
     SMS_PROVIDER: str = "afromessage"  # mock | afromessage | geezsms
     SMS_API_KEY: str = (
@@ -25,9 +25,7 @@ class Settings(BaseSettings):
     SMS_API_BASE_URL: str = (
         "https://api.afromessage.com/api/send"  # provider-specific base URL
     )
-    SMS_RETURN_URL: str = (
-        "https://visitor-scores-groove-hundred.trycloudflare.com/sms/afromessage/callback"
-    )
+    SMS_RETURN_URL: str = "https://waffle-api-ten.vercel.app/sms/afromessage/callback"
     JWT_ALGORITHM: str = "HS256"
     JWT_EXPIRES_SECONDS: int = 86400
     SCHEDULER_INTERVAL_SECONDS: int = 60
